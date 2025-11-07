@@ -1,0 +1,32 @@
+.post {
+  border: 1px solid gray;
+  border-radius: 8px;
+  padding: 10px 20px;
+}
+.post > h1 {
+  font-size: 24px;
+  font-weight: 600;
+}
+.post > p {
+  font-size: 14px;
+  font-weight: 400;
+}
+.post-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+a {
+  text-decoration: unset;
+  color: unset;
+}
+
+a:active {
+  color: unset;
+}
+
+.flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
