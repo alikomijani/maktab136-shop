@@ -119,29 +119,130 @@
       "price": 249,
       "description": "Budget-friendly tablet ideal for streaming and reading.",
       "quantity": 22
+    },
+    {
+      "id": 16,
+      "name": "Sloane Raymond",
+      "categoryId": 1,
+      "price": 204,
+      "description": "Velit quasi alias ip",
+      "quantity": 4
+    },
+    {
+      "name": "Tarik Joseph",
+      "categoryId": 2,
+      "price": 327,
+      "description": "Pariatur Sint excep",
+      "quantity": 986,
+      "id": 18
+    },
+    {
+      "name": "Igor Lyons",
+      "categoryId": 2,
+      "price": 628,
+      "description": "Molestiae et sunt mo",
+      "quantity": 328,
+      "id": 19
+    },
+    {
+      "name": "Sophia Haley",
+      "categoryId": 3,
+      "price": 612,
+      "description": "In id delectus ut ",
+      "quantity": 987,
+      "id": 20
     }
   ],
   "categories": [
-    { "id": 1, "name": "Phones" },
-    { "id": 2, "name": "Laptops" },
-    { "id": 3, "name": "Tablets" }
+    {
+      "id": 1,
+      "name": "Phones"
+    },
+    {
+      "id": 2,
+      "name": "Laptops"
+    },
+    {
+      "id": 3,
+      "name": "Tablets"
+    }
   ],
   "comments": [
-    { "id": 1, "body": "Excellent battery life!", "productId": 1 },
-    { "id": 2, "body": "Camera is top-notch!", "productId": 2 },
-    { "id": 3, "body": "Smooth Android experience.", "productId": 3 },
-    { "id": 4, "body": "Lightweight and fast.", "productId": 4 },
-    { "id": 5, "body": "A bit expensive but worth it.", "productId": 5 },
-    { "id": 6, "body": "Perfect for gaming.", "productId": 6 },
-    { "id": 7, "body": "Good performance for its price.", "productId": 9 },
-    { "id": 8, "body": "Display quality is amazing.", "productId": 8 },
-    { "id": 9, "body": "Lags occasionally.", "productId": 10 },
-    { "id": 10, "body": "Very sleek design!", "productId": 12 },
-    { "id": 11, "body": "Battery drains fast.", "productId": 13 },
-    { "id": 12, "body": "Incredible display quality.", "productId": 14 },
-    { "id": 13, "body": "Good for casual use.", "productId": 15 },
-    { "id": 14, "body": "Takes great photos.", "productId": 11 },
-    { "id": 15, "body": "Loving the performance.", "productId": 7 }
+    {
+      "id": 1,
+      "body": "Excellent battery life!",
+      "productId": 1
+    },
+    {
+      "id": 2,
+      "body": "Camera is top-notch!",
+      "productId": 2
+    },
+    {
+      "id": 3,
+      "body": "Smooth Android experience.",
+      "productId": 3
+    },
+    {
+      "id": 4,
+      "body": "Lightweight and fast.",
+      "productId": 4
+    },
+    {
+      "id": 5,
+      "body": "A bit expensive but worth it.",
+      "productId": 5
+    },
+    {
+      "id": 6,
+      "body": "Perfect for gaming.",
+      "productId": 6
+    },
+    {
+      "id": 7,
+      "body": "Good performance for its price.",
+      "productId": 9
+    },
+    {
+      "id": 8,
+      "body": "Display quality is amazing.",
+      "productId": 8
+    },
+    {
+      "id": 9,
+      "body": "Lags occasionally.",
+      "productId": 10
+    },
+    {
+      "id": 10,
+      "body": "Very sleek design!",
+      "productId": 12
+    },
+    {
+      "id": 11,
+      "body": "Battery drains fast.",
+      "productId": 13
+    },
+    {
+      "id": 12,
+      "body": "Incredible display quality.",
+      "productId": 14
+    },
+    {
+      "id": 13,
+      "body": "Good for casual use.",
+      "productId": 15
+    },
+    {
+      "id": 14,
+      "body": "Takes great photos.",
+      "productId": 11
+    },
+    {
+      "id": 15,
+      "body": "Loving the performance.",
+      "productId": 7
+    }
   ],
   "profile": {
     "name": "Ali Komijani"

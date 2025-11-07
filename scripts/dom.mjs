@@ -64,7 +64,30 @@ export function createProductCard(product) {
   });
   return card;
 }
-
+export function Input({ id, name, attributes = [], events = [], label = "" }) {
+  const input = el("input", {
+    className: "form-control",
+    attributes: [
+      { key: "id", value: id },
+      { key: "name", value: name },
+      ...attributes,
+    ],
+    events,
+  });
+  if (label) {
+    return el("div", {
+      children: [
+        el("label", {
+          className: "form-label",
+          innerText: label,
+          attributes: [{ key: "for", value: id }],
+        }),
+        input,
+      ],
+    });
+  }
+  return input;
+}
 export function SearchInput({
   id,
   name,
@@ -85,17 +108,16 @@ export function SearchInput({
         innerText: "search",
         attributes: [{ key: "id", value: `${id}_label` }],
       }),
-      el("input", {
-        className: "form-control",
+      Input({
+        id,
+        name,
+        events,
         attributes: [
-          { key: "id", value: id },
           { key: "placeholder", value: "Search" },
           { key: "aria-describedby", value: `${id}_label` },
-          { key: "name", value: name },
           { key: "type", value: "search" },
           ...attributes,
         ],
-        events,
       }),
     ],
   });
